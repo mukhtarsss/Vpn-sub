@@ -1,6 +1,6 @@
-#profile-title=M7PARSiNGSUB
-#profile-update-interval=2
-#announcement=vpnsub by @Lolopoq
+#profile-title: M7PARSiNGSUB
+#profile-update-interval: 2
+#announce: vpnsub by @Lolopoq
 vless://00000000-0000-0000-0000-000000000000@example.invalid:443?type=tcp#TEST-VLESS END
 vless://TEST@example.invalid:443
 trojan://TEST@example.invalid:443
